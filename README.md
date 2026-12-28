@@ -4,6 +4,10 @@ This folder is a lightweight job-search workspace. `applications.md` is the Mark
 
 `recruiter_sources.md` tracks executive-search and recruitment firms to contact. Initial relevance notes are based on each firm's public website and are a starting point to validate in a conversation.
 `learning_resources.md` collects useful videos, articles, and other learning resources.
+`trainings.md` tracks training programs under consideration.
+`consulting/partners.md` tracks potential partners for setting up and supporting consulting activity.
+`resume/RemyCrepin_EN.md` contains the English resume to use as background context when tailoring applications and outreach.
+`invoices/summary.md` summarizes invoices saved in `invoices/`.
 
 The applications tracker starts empty; add only roles you are actually considering. Its suggested statuses and role-fit prompts are documented in the file.
 
